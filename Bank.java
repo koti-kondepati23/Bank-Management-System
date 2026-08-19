@@ -47,4 +47,26 @@ public class Bank {
         return result;
     }
 
+    boolean deposit(double amount) {
+        if (amount > 0) {
+            balance += amount;
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    boolean withdraw(double amount) {
+        if (amount > 0 && balance > amount) {
+            balance -= amount;
+            return true;
+        } else {
+            return false;
+        }
+    }
+
+    double checkbalance() {
+        return balance;
+    }
+
 }
