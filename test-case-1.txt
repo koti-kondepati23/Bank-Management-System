@@ -1,27 +1,114 @@
 Enter Bank Name: 
-sbi
+SBI
 Enter User ID: 
 123
 Enter User Name: 
-koti
+Koti
 Enter Account Number: 
-38373703
+9885548944
 Enter Account Type: 
-savings
+Svaings
 Enter Balance: 
-1000
-Bank name: sbi
+2000
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+1
+Bank name: SBI
 User ID: 123
-User Name: koti
-Account Number: 38373703
-Account Type: savings
-Current Balance: 1000.0
-Account Summary:
- Bank Name: sbi
-User Name: koti
-Account Number: 38373703
-Account Type: savings
-Current Balance: 1000.0
-Enter Minimum Balance:
+User Name: Koti
+Account Number: 9885548944
+Account Type: Svaings
+Current Balance: 2000.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+2
+Enter Deposit Amount: 
+200
+Amount Deposited Successfully.
+Available Balance: 2200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+3
+Enter Withdraw Amount: 
 1000
-Minimum Balance is maintained
+Amount Withdrawn Successfully.
+Available Balance: 1200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+4
+Available Balance: 1200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+5
+Account Summary:
+Bank Name: SBI
+User Name: Koti
+Account Number: 9885548944
+Account Type: Svaings
+Current Balance: 1200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+6
+Enter Minimum Balance: 
+1000
+Minimum Balance is maintained.
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+0
+Thanks for using the Bank Application...

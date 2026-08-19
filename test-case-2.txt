@@ -1,53 +1,114 @@
 Enter Bank Name: 
-SBI
+sbi
 Enter User ID: 
-465
+123
 Enter User Name: 
-Kondepati Koteswara Rao
+Koti
 Enter Account Number: 
-4336574889
+9885548944
 Enter Account Type: 
-Zero Svaings Account
+Svaings
 Enter Balance: 
-1400 
-Bank name: SBI
-User ID: 465
-User Name: Kondepati Koteswara Rao
-Account Number: 4336574889
-Account Type: Zero Svaings Account
-Current Balance: 1400.0
-Account Summary: Bank Name: SBI
-User Name: Kondepati Koteswara Rao
-Account Number: 4336574889
-Account Type: Zero Svaings Account
-Current Balance: 1400.0
+1200
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+1
+Bank name: sbi
+User ID: 123
+User Name: Koti
+Account Number: 9885548944
+Account Type: Svaings
+Current Balance: 1200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+2
+Enter Deposit Amount: 
+12000
+Amount Deposited Successfully.
+Available Balance: 13200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+3
+Enter Withdraw Amount: 
+13000
+Amount Withdrawn Successfully.
+Available Balance: 200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+4
+Available Balance: 200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+5
+Account Summary:
+Bank Name: sbi
+User Name: Koti
+Account Number: 9885548944
+Account Type: Svaings
+Current Balance: 200.0
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+6
 Enter Minimum Balance: 
 1000
-Minimum Balance is maintained
-PS C:\Users\kotik\Desktop\Bank-Management-System>  c:; cd 'c:\Users\kotik\Desktop\Bank-Management-System'; & 'C:\Program Files\Java\jdk-21.0.10\bin\java.exe' '-XX:+ShowCodeDetailsInExceptionMessages' '-cp' 'C:\Users\kotik\AppData\Roaming\Antigravity IDE\User\workspaceStorage\1f18a82fb5e103023e3d73e3f9f195a1\redhat.java\jdt_ws\Bank-Management-System_4f0272b7\bin' 'BankApplication' 
-Enter Bank Name: 
-SBI
-Enter User ID: 
-465
-Enter User Name: 
-Kondepati Koteswara Rao
-Enter Account Number: 
-4336574889
-Enter Account Type: 
-Zero Savings Account
-Enter Balance: 
-120
-Bank name: SBI
-User ID: 465
-User Name: Kondepati Koteswara Rao
-Account Number: 4336574889
-Account Type: Zero Savings Account
-Current Balance: 120.0
-Account Summary: Bank Name: SBI
-User Name: Kondepati Koteswara Rao
-Account Number: 4336574889
-Account Type: Zero Savings Account
-Current Balance: 120.0
-Enter Minimum Balance: 
-1000
-Minimum Balance is not maintained
+Minimum Balance is not maintained.
+===============MENU===============
+
+1. Display Complete Details
+2. Deposit Amount
+3. Withdraw Amount
+4. Check Balance
+5. Display Account Summary
+6. Check Minimum Balance
+0. Exit
+Enter Your Choice:
+0
+Thanks for using the Bank Application...
